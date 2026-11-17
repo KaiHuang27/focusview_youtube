@@ -1,6 +1,6 @@
 # Chrome Web Store 商品說明
 
-## 1.2.0 發布準備（2026-11-17）
+## 1.2.0 上傳紀錄（2026-11-17）
 
 - 版號同步為 1.2.0；Safari 僅同步本機版本與 build 10，不提交 Apple 發布。
 - 安裝包：`dist/focusview-1.2.0.zip`，68 個預期檔案逐一比對本機內容，ZIP 完整性檢查通過。
@@ -8,7 +8,11 @@
 - Node 測試：130 項通過，0 失敗；Chrome、Safari 與 package 版號一致。
 - 新增 `storage` 權限，僅保存提醒計數與偏好；上傳後須確認商店權限用途及隱私揭露。
 - 目標項目：`jbdndcjclbghkmbiehjigaapembpbgdb`。隱私政策：https://sites.google.com/view/focusview-privacy-policy 。
-- 使用者已授權上傳、送審與審核通過後自動發布。目前 CWS 要求發布帳戶重新驗證，尚未上傳或送審。
+- 使用者已授權上傳、送審與審核通過後自動發布。登入驗證完成後，已上傳 ZIP 並在套件頁確認草稿版本 1.2.0、storage 與既有網站存取權限。
+- 已補填並儲存 storage 權限理由：僅以 chrome.storage.local 保存提醒計數與偏好，不同步、不傳送、不記錄瀏覽歷史，亦不驗證評分或付款完成。
+- 後台確認免費、公開、所有區域設定。未變更資料使用勾選與既有三項承諾。
+- 公開隱私政策仍含 1.0.0 與「不要求額外權限」舊文案。自動核准審查要求另取得政策修改授權；已向使用者提出具體修改內容，等待授權前不修改政策、不送審。
+- 發布者：Kodin Gai（`af8ec36e-fc0d-47f9-b3fd-449dd85fd1c4`）。準備提交：`81e2fe6`。
 
 
 商品 ID：`jbdndcjclbghkmbiehjigaapembpbgdb`。發布者：`af8ec36e-fc0d-47f9-b3fd-449dd85fd1c4`。

@@ -64,7 +64,7 @@ For support, feedback, or bug reports, email `kodin.gai.apps@gmail.com`.
 
 ## Release Notes
 
-Chrome release being prepared: `1.2.0`.
+Chrome draft uploaded: `1.2.0` (not yet submitted; public privacy policy update pending).
 
 See [CHANGELOG.md](CHANGELOG.md).
 
