@@ -64,7 +64,7 @@ For support, feedback, or bug reports, email `kodin.gai.apps@gmail.com`.
 
 ## Release Notes
 
-Latest submitted Chrome release: `1.1.8` (review pending).
+Chrome release being prepared: `1.2.0`.
 
 See [CHANGELOG.md](CHANGELOG.md).
 

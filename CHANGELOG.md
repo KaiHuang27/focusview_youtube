@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 - 2026-11-17
+
+- Added branded in-player rating and optional coffee support reminders with local-only cross-tab state.
+- Added system light/dark appearance, accessible modal interactions, and matching rating/coffee icons.
+- Added local storage permission and a background handler for persistent reminder preferences.
+- Added toolbar coffee links and verified reminder behavior in Edge across tabs and browser restarts.
 
 - Changed default support reminders to every 20 activations, the first footer click to 60, and subsequent clicks to 100.
 - Rating and support links reset reminders to every 20 activations while preserving footer-click history.

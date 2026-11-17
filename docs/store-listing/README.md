@@ -1,5 +1,16 @@
 # Chrome Web Store 商品說明
 
+## 1.2.0 發布準備（2026-11-17）
+
+- 版號同步為 1.2.0；Safari 僅同步本機版本與 build 10，不提交 Apple 發布。
+- 安裝包：`dist/focusview-1.2.0.zip`，68 個預期檔案逐一比對本機內容，ZIP 完整性檢查通過。
+- SHA-256：`c95729c06b5ff8176d84c4b4dbc04a467a1dad3315bf77cdd862195094fbfb3b`。
+- Node 測試：130 項通過，0 失敗；Chrome、Safari 與 package 版號一致。
+- 新增 `storage` 權限，僅保存提醒計數與偏好；上傳後須確認商店權限用途及隱私揭露。
+- 目標項目：`jbdndcjclbghkmbiehjigaapembpbgdb`。隱私政策：https://sites.google.com/view/focusview-privacy-policy 。
+- 使用者已授權上傳、送審與審核通過後自動發布。目前 CWS 要求發布帳戶重新驗證，尚未上傳或送審。
+
+
 商品 ID：`jbdndcjclbghkmbiehjigaapembpbgdb`。發布者：`af8ec36e-fc0d-47f9-b3fd-449dd85fd1c4`。
 
 ## 多語系文案修訂（2026-11-11，尚未套用商店）
